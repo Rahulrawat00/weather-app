@@ -24,6 +24,7 @@ html, body{
     align-items: center;
     padding: var(--padding-xl);
 background-image: url(bg1.png);
+    background-repeat:no-repeat;
 background-size: cover;
 background-position: center;
 flex-direction: column;
